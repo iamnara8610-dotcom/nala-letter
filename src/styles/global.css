@@ -1227,9 +1227,7 @@ main {
 .lead + .lead {
   margin-top: 6px;
 }
-.lead--first::first-letter {
-  font-family: var(--font-serif);
-}
+
 
 .letter-section {
   padding-top: 64px;
