@@ -28,8 +28,9 @@ export function HomePage() {
           <span>by {site.brand} · JEJU</span>
         </div>
         <h1 className="masthead__title">
-          NALA <em>Letter</em>
+          NALA <em>Newsletter</em>
         </h1>
+        <p className="masthead__ko">{site.titleKo}</p>
         <div className="masthead__bottom">
           <p className="masthead__tagline">{site.tagline}</p>
           {latest ? (
@@ -69,7 +70,7 @@ export function HomePage() {
           </div>
         </section>
       ) : (
-        <section className="container empty-note">첫 번째 NALA LETTER를 준비하고 있어요.</section>
+        <section className="container empty-note">첫 번째 나라필라 뉴스레터를 준비하고 있어요.</section>
       )}
 
       {/* ── ABOUT THE LETTER ───────────────── */}
@@ -77,7 +78,7 @@ export function HomePage() {
         <div className="container about__inner">
           <p className="eyebrow">ABOUT THE LETTER</p>
           <p className="about__lead">
-            NALA LETTER는 나라필라테스가 매달 전하는 <br className="br-md" />
+            나라필라 뉴스레터는 나라필라테스가 매달 전하는 <br className="br-md" />
             움직임과 일상의 기록입니다.
           </p>
           <p className="about__text">
@@ -128,7 +129,7 @@ export function HomePage() {
           <div>
             <p className="eyebrow">BACK ISSUES</p>
             <h2 id="issues-title" className="section-head__title">
-              지난 NALA LETTER
+              지난 뉴스레터
             </h2>
           </div>
           <Link to="/archive" className="text-link">
@@ -145,7 +146,7 @@ export function HomePage() {
         ) : (
           <p className="issues__empty">
             지금은 <strong>{latest ? issueLabelKo(latest.slug) : '첫 호'}</strong>가 첫 번째 이야기예요. 매달 발행되는
-            NALA LETTER는 이곳과 아카이브에 차곡차곡 보관됩니다.
+            뉴스레터는 이곳과 아카이브에 차곡차곡 보관됩니다.
           </p>
         )}
 

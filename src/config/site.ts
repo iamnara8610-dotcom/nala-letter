@@ -1,6 +1,6 @@
 /**
  * ─────────────────────────────────────────────
- *  NALA LETTER 사이트 설정 파일
+ *  나라필라 뉴스레터 (NALA NEWSLETTER) 사이트 설정 파일
  *  링크·연락처·주소가 바뀌면 이 파일만 수정하세요.
  *  (디자인 코드는 건드릴 필요가 없습니다)
  * ─────────────────────────────────────────────
@@ -10,9 +10,12 @@ export const site = {
   siteUrl: 'https://nala-letter.nalapilates.workers.dev',
 
   brand: 'NALA PILATES',
-  title: 'NALA LETTER',
+  /** 영문 타이틀 (메인 상단 큰 제목) */
+  title: 'NALA NEWSLETTER',
+  /** 한글 이름 (부제목·카톡 미리보기·탭 제목) */
+  titleKo: '나라필라 뉴스레터',
   tagline: 'MOVEMENT · LIFE · WELLNESS',
-  description: '움직임과 일상, 웰니스를 전하는 나라필라테스의 월간 매거진 NALA LETTER.',
+  description: '움직임과 일상, 웰니스를 전하는 나라필라테스의 월간 소식, 나라필라 뉴스레터.',
 
   /** 공유(카카오톡 등) 미리보기 기본 이미지. public 폴더 기준 경로 */
   defaultShareImage: '/images/share-default.jpg',

@@ -14,7 +14,7 @@ export function VideoSlot({ video }: { video: LetterVideo }) {
         <div className={`video-slot__frame ${v.vertical ? 'is-vertical' : ''}`}>
           <iframe
             src={v.embedUrl}
-            title={video.caption || 'NALA LETTER 영상'}
+            title={video.caption || '나라필라 뉴스레터 영상'}
             loading="lazy"
             allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
             allowFullScreen

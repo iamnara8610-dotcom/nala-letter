@@ -36,7 +36,7 @@ export function ImageSlot({ image, ratio = 'wide', label = 'PHOTO', className = 
           />
         ) : (
           <div className="img-slot__placeholder" role="img" aria-label={image?.alt || '사진 준비 중'}>
-            <span className="img-slot__mark">NALA LETTER</span>
+            <span className="img-slot__mark">NALA NEWSLETTER</span>
             <span className="img-slot__label">{label}</span>
             {import.meta.env.DEV && image?.src ? <code className="img-slot__path">{image.src}</code> : null}
           </div>

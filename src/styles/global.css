@@ -628,7 +628,7 @@ main {
   font-family: var(--font-serif);
   font-weight: 400;
   font-variation-settings: 'opsz' 144;
-  font-size: clamp(64px, 19vw, 200px);
+  font-size: clamp(64px, 11.5vw, 150px);
   line-height: 0.86;
   letter-spacing: -0.035em;
   color: var(--forest);
@@ -639,6 +639,13 @@ main {
   font-style: italic;
   font-weight: 300;
   color: var(--terracotta);
+}
+.masthead__ko {
+  margin: -2px 0 16px;
+  font-size: clamp(15px, 3.8vw, 20px);
+  font-weight: 700;
+  letter-spacing: 0.32em;
+  color: var(--forest);
 }
 .masthead__bottom {
   padding-top: 12px;
@@ -661,12 +668,11 @@ main {
   /* 모바일: NALA / Letter 두 줄로 크게 */
   .masthead__title {
     white-space: normal;
-    font-size: clamp(76px, 27vw, 150px);
-    line-height: 0.88;
+    font-size: clamp(54px, 17.5vw, 120px);
+    line-height: 0.9;
   }
   .masthead__title em {
     display: block;
-    padding-left: 0.42em;
   }
 }
 

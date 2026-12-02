@@ -8,7 +8,7 @@ export function Header({ path }: { path: string }) {
   return (
     <header className="site-header">
       <div className="site-header__inner">
-        <Link to="/" className="wordmark" aria-label={`${site.brand} — NALA LETTER 홈`}>
+        <Link to="/" className="wordmark" aria-label={`${site.brand} — 나라필라 뉴스레터 홈`}>
           {site.brand}
         </Link>
         <nav className="site-nav" aria-label="주요 메뉴">

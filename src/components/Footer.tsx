@@ -52,7 +52,7 @@ export function Footer() {
             </li>
           ))}
           <li>
-            <Link to="/archive">지난 NALA LETTER 모두 보기 →</Link>
+            <Link to="/archive">지난 뉴스레터 모두 보기 →</Link>
           </li>
         </ul>
       </div>

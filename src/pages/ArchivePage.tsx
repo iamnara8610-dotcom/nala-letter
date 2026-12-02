@@ -4,7 +4,7 @@ import { usePageMeta } from '../components/usePageMeta';
 import { Link } from '../lib/router';
 
 export function ArchivePage() {
-  usePageMeta('Archive', '지금까지 발행된 NALA LETTER를 연도별·월별로 모아두었어요.');
+  usePageMeta('Archive', '지금까지 발행된 나라필라 뉴스레터를 연도별·월별로 모아두었어요.');
   const years = groupByYear();
 
   return (
@@ -15,7 +15,7 @@ export function ArchivePage() {
           All <em>Letters</em>
         </h1>
         <p className="archive-hero__text">
-          지금까지 발행된 NALA LETTER를 모두 모아두었어요. <br className="br-md" />
+          지금까지 발행된 나라필라 뉴스레터를 모두 모아두었어요. <br className="br-md" />
           보고 싶은 달을 눌러 다시 읽어보세요.
         </p>
         <p className="archive-hero__count">총 {letters.length}개의 호</p>

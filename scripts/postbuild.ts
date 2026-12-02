@@ -45,7 +45,7 @@ function metaBlock(o: { title: string; description: string; url: string; image?:
     `<meta name="description" content="${esc(o.description)}" />`,
     `<link rel="canonical" href="${esc(o.url)}" />`,
     `<meta property="og:type" content="${o.type ?? 'website'}" />`,
-    `<meta property="og:site_name" content="${esc(site.title)}" />`,
+    `<meta property="og:site_name" content="${esc(site.titleKo)}" />`,
     `<meta property="og:locale" content="ko_KR" />`,
     `<meta property="og:title" content="${esc(o.title)}" />`,
     `<meta property="og:description" content="${esc(o.description)}" />`,
@@ -91,7 +91,7 @@ async function main() {
     withMeta(
       template,
       metaBlock({
-        title: `${site.title} — 나라필라테스 월간 매거진`,
+        title: `${site.titleKo} — ${site.title}`,
         description: latest ? `${latest.title} · ${site.description}` : site.description,
         url: `${site.siteUrl}/`,
         image: shareImage(latest?.cover.src, latest?.slug),
@@ -105,8 +105,8 @@ async function main() {
     withMeta(
       template,
       metaBlock({
-        title: `Archive | ${site.title}`,
-        description: '지금까지 발행된 NALA LETTER를 연도별·월별로 모아두었어요.',
+        title: `Archive | ${site.titleKo}`,
+        description: '지금까지 발행된 나라필라 뉴스레터를 연도별·월별로 모아두었어요.',
         url: `${site.siteUrl}/archive`,
         image: shareImage(latest?.cover.src, latest?.slug),
       }),
@@ -121,7 +121,7 @@ async function main() {
       withMeta(
         template,
         metaBlock({
-          title: `${l.title} | ${site.title} ${y}년 ${Number(m)}월호`,
+          title: `${l.title} | ${site.titleKo} ${y}년 ${Number(m)}월호`,
           description: l.summary,
           url: `${site.siteUrl}/letter/${l.slug}`,
           image: shareImage(l.cover.src, l.slug),
@@ -134,7 +134,7 @@ async function main() {
   // 404 (없는 주소 → 앱이 '페이지 없음' 화면 표시)
   write(
     '404.html',
-    withMeta(template, metaBlock({ title: `페이지를 찾을 수 없어요 | ${site.title}`, description: site.description, url: site.siteUrl })),
+    withMeta(template, metaBlock({ title: `페이지를 찾을 수 없어요 | ${site.titleKo}`, description: site.description, url: site.siteUrl })),
   );
 
   // sitemap / robots
@@ -147,7 +147,7 @@ async function main() {
   );
   write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${site.siteUrl}/sitemap.xml\n`);
 
-  console.log(`✅ NALA LETTER: 공개 ${letters.length}개 호 페이지 생성 완료 (${letters.map((l) => l.slug).join(', ') || '없음'})`);
+  console.log(`✅ 나라필라 뉴스레터: 공개 ${letters.length}개 호 페이지 생성 완료 (${letters.map((l) => l.slug).join(', ') || '없음'})`);
 }
 
 main().catch((e) => {

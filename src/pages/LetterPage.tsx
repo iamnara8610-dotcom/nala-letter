@@ -25,7 +25,7 @@ function LetterView({ letter }: { letter: IssuedLetter }) {
       <header className="letter-hero container">
         <div className="letter-hero__meta">
           <Link to="/" className="text-link text-link--muted">
-            ← NALA LETTER
+            ← 나라필라 뉴스레터
           </Link>
           <span className="letter-hero__vol">
             {volLabel(letter.issueNumber)} · {issueLabelEn(letter.slug)}
