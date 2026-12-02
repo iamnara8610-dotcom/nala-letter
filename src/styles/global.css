@@ -911,6 +911,15 @@ main {
   }
 }
 
+.letter-section__linkrow {
+  margin-top: 24px;
+}
+@media (min-width: 900px) {
+  .letter-section__linkrow {
+    padding-left: calc(var(--gutter) + 104px);
+  }
+}
+
 .letter-section__link {
   justify-self: start;
   margin-top: 8px;
@@ -1342,6 +1351,25 @@ main {
 
 .letter-gallery--1 .img-slot--square {
   max-width: 560px;
+}
+/* 원본 비율 그대로 (안내 포스터 등) */
+.img-slot--auto .img-slot__frame {
+  aspect-ratio: auto;
+  background: transparent;
+}
+.img-slot--auto .img-slot__frame img {
+  position: static;
+  width: 100%;
+  height: auto;
+}
+.img-slot--auto .img-slot__placeholder {
+  position: relative;
+  aspect-ratio: 1 / 1.414;
+}
+.letter-gallery--1 .img-slot--auto {
+  max-width: 560px;
+  margin-inline: auto;
+  box-shadow: 0 10px 30px rgba(38, 52, 39, 0.12);
 }
 
 .container-mid > .video-slot {

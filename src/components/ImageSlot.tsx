@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import type { LetterImage } from '../content/types';
 
-type Ratio = 'cover' | 'wide' | 'portrait' | 'square';
+type Ratio = 'cover' | 'wide' | 'portrait' | 'square' | 'auto';
 
 interface Props {
   image?: LetterImage;

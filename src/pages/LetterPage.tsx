@@ -77,11 +77,6 @@ function LetterView({ letter }: { letter: IssuedLetter }) {
                 {s.body.map((p, j) => (
                   <p key={j}>{p}</p>
                 ))}
-                {s.link ? (
-                  <a className="btn btn--ghost btn--sm letter-section__link" href={s.link.url} target="_blank" rel="noopener noreferrer">
-                    {s.link.label} <span aria-hidden="true">↗</span>
-                  </a>
-                ) : null}
               </div>
             </div>
 
@@ -101,6 +96,14 @@ function LetterView({ letter }: { letter: IssuedLetter }) {
             {s.video ? (
               <div className="container-mid">
                 <VideoSlot video={s.video} />
+              </div>
+            ) : null}
+
+            {s.link ? (
+              <div className="container-text letter-section__linkrow">
+                <a className="btn btn--ghost btn--sm" href={s.link.url} target="_blank" rel="noopener noreferrer">
+                  {s.link.label} <span aria-hidden="true">↗</span>
+                </a>
               </div>
             ) : null}
           </section>

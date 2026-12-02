@@ -10,8 +10,8 @@ export interface LetterImage {
   alt: string;
   /** 사진 아래 작은 캡션 (선택) */
   caption?: string;
-  /** 사진 비율 (선택). 비우면 자동: 1장이면 가로 3:2, 여러 장이면 세로 4:5. 인증서·포스터는 'square' */
-  ratio?: 'wide' | 'portrait' | 'square';
+  /** 사진 비율 (선택). 비우면 자동: 1장이면 가로 3:2, 여러 장이면 세로 4:5. 인증서는 'square', 안내 포스터처럼 자르면 안 되는 이미지는 'auto'(원본 비율 그대로) */
+  ratio?: 'wide' | 'portrait' | 'square' | 'auto';
 }
 
 export interface LetterVideo {
@@ -19,6 +19,8 @@ export interface LetterVideo {
   url: string;
   /** 재생 전 보이는 대표 이미지 (mp4 파일일 때 권장) */
   poster?: string;
+  /** true면 소리 없이 자동 반복 재생 (짧은 움짤처럼). 5~15초 영상에 권장 */
+  loop?: boolean;
   caption?: string;
 }
 

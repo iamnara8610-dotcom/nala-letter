@@ -25,9 +25,12 @@ export function VideoSlot({ video }: { video: LetterVideo }) {
           <video
             src={v.src}
             poster={video.poster}
-            controls
+            controls={!video.loop}
+            autoPlay={video.loop}
+            muted={video.loop}
+            loop={video.loop}
             playsInline
-            preload="metadata"
+            preload={video.loop ? 'auto' : 'metadata'}
             onLoadedMetadata={(e) => setVertical(e.currentTarget.videoHeight > e.currentTarget.videoWidth)}
           />
         </div>
