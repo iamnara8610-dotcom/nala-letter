@@ -128,7 +128,8 @@ const letter: Letter = {
   news: {
     title: 'DECEMBER AT A GLANCE',
     items: [
-      { tag: '12.08 TUE', title: '산전 그룹 레슨 시작 · 다이어트 필라테스', text: '산전 화·목 마감(대기 가능), 월·수 모집 중' },
+      { tag: '12.08 TUE', title: '다이어트 필라테스', text: '민지 선생님 · 비회원 체험 가능' },
+      { tag: '12.08 TUE', title: '산전 그룹 레슨 시작', text: '화·목 마감(대기 가능) · 월·수 오후 8시 모집 중' },
       { tag: '12.14 MON', title: '아로마 릴렉스 필라테스', text: '소혜 선생님 · 비회원 체험 가능' },
       { tag: '12.17 THU', title: '볼란스 필라테스', text: '성희 선생님 · 척추 긴장 풀기 클래스' },
       { tag: '~ 12.24', title: '새 출발 패키지 마감', text: '4가지 맞춤 패키지 · 2인 함께 등록 시 추가 할인' },
